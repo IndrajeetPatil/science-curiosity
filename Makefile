@@ -44,7 +44,13 @@ lint: ## Check Markdown and spelling
 link-check: ## Check maintained documentation and source links
 	lychee .
 
+actions-lock: ## Regenerate and verify .github/workflows/actions.lock
+	bash scripts/actions-lock.sh
+
+actions-lock-verify: ## Verify .github/workflows/actions.lock
+	bash scripts/actions-lock.sh --verify
+
 clean: ## Remove generated previews
 	rm -rf build
 
-.PHONY: help doctor build pdf social-card watch render inspect check lint link-check clean
+.PHONY: help doctor build pdf social-card watch render inspect check lint link-check clean actions-lock actions-lock-verify
