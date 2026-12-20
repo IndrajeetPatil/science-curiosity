@@ -7,7 +7,9 @@ Typst source for the Marathi book *Science Curiosity*. Start with the
 ## Before committing
 
 - Run `make check lint link-check`. Inspect rendered pages (`make render`)
-  after typesetting or layout changes.
+  after typesetting or layout changes. Run `make actions-lock` after changing
+  any `uses:` reference in `.github/workflows/` so
+  `.github/workflows/actions.lock` stays in sync.
 
 - Commit source changes together with the rebuilt `science-curiosity.pdf`.
 
